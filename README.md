@@ -1,3 +1,5 @@
+[![Deploy to xmit](https://github.com/adamdjbrett/theological.me/actions/workflows/scheduled_build.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/theological.me/actions/workflows/scheduled_build.yml)
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/674affa7-8c9a-4701-811a-fcf1aacf73d6/deploy-status)](https://app.netlify.com/sites/theological/deploys)
 
 # Theological.me
@@ -70,3 +72,5 @@ Huge thanks to generous sponsors of this project!
 ## Licence
 
 No license. [Public domain, no strings attached.](https://raw.githubusercontent.com/lwojcik/eleventy-template-multiplicity/main/LICENSE) Yes, I'm being serious.
+
+Thanks to [xmit.co](https://xmit.co) for hosting.
