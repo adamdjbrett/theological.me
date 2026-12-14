@@ -4,7 +4,7 @@ module.exports = {
   title: "Theology RSS Reeder",
   description: "Theology Blog feed reader",
   author: "Multiple Authors",
-  url: "https://theological.me",
+  url: "https://www.theological.me",
   github: {
     project: "https://github.com/lwojcik/eleventy-template-multiplicity",
   },
