@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      SITE_URL: https://www.theological.me
+      SITE_URL: https://theological.me
       XMIT_TEAM: ${{ vars.XMIT_TEAM }}
     steps:
       - uses: actions/checkout@v7
